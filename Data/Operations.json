@@ -1,0 +1,261 @@
+{
+    "operation":[
+        {
+            "OpeCode": "AirOffOn",
+            "OpeName": "Aircraft Offload/Onload",
+            "Teams":[
+                {
+                    "Team_Code":"T01",
+                    "Team_Name":"Team 1"
+                },
+                {
+                    "Team_Code":"T02",
+                    "Team_Name":"Team 2"
+                },
+                {
+                    "Team_Code":"T03",
+                    "Team_Name":"Team 3"
+                },
+                {
+                    "Team_Code":"T04",
+                    "Team_Name":"Team 4"
+                },
+                {
+                    "Team_Code":"T05",
+                    "Team_Name":"Team 5"
+                },
+                {
+                    "Team_Code":"T06",
+                    "Team_Name":"Team 6"
+                },
+                {
+                    "Team_Code":"T07",
+                    "Team_Name":"Team 7"
+                },
+                {
+                    "Team_Code":"T08",
+                    "Team_Name":"Team 8"
+                },
+                {
+                    "Team_Code":"T09",
+                    "Team_Name":"Team 9"
+                },
+                {
+                    "Team_Code":"T10",
+                    "Team_Name":"Team 10"
+                },
+                {
+                    "Team_Code":"T11",
+                    "Team_Name":"Team 11"
+                },
+                {
+                    "Team_Code":"T12",
+                    "Team_Name":"Team 12"
+                },
+                {
+                    "Team_Code":"T13",
+                    "Team_Name":"Team 13"
+                },
+                {
+                    "Team_Code":"T14",
+                    "Team_Name":"Team 14"
+                },
+                {
+                    "Team_Code":"T15",
+                    "Team_Name":"Team 15"
+                },
+                {
+                    "Team_Code":"T16",
+                    "Team_Name":"Team 16"
+                },
+                {
+                    "Team_Code":"T17",
+                    "Team_Name":"Team 17"
+                },
+                {
+                    "Team_Code":"T18",
+                    "Team_Name":"Team 18"
+                },
+                {
+                    "Team_Code":"T19",
+                    "Team_Name":"Team 19"
+                },
+                {
+                    "Team_Code":"T20",
+                    "Team_Name":"Team 20"
+                },
+                {
+                    "Team_Code":"T21",
+                    "Team_Name":"Team 21"
+                },
+                {
+                    "Team_Code":"T22",
+                    "Team_Name":"Team 22"
+                },
+                {
+                    "Team_Code":"T23",
+                    "Team_Name":"Team 23"
+                },
+                {
+                    "Team_Code":"T24",
+                    "Team_Name":"Team 24"
+                },
+                {
+                    "Team_Code":"T25",
+                    "Team_Name":"Team 25"
+                },
+                {
+                    "Team_Code":"T26",
+                    "Team_Name":"Team 26"
+                },
+                {
+                    "Team_Code":"T27",
+                    "Team_Name":"Team 27"
+                },
+                {
+                    "Team_Code":"T28",
+                    "Team_Name":"Team 28"
+                },
+                {
+                    "Team_Code":"T29",
+                    "Team_Name":"Team 29"
+                },
+                {
+                    "Team_Code":"T30",
+                    "Team_Name":"Team 30"
+                },
+                {
+                    "Team_Code":"T31",
+                    "Team_Name":"Team 31"
+                },
+                {
+                    "Team_Code":"T32",
+                    "Team_Name":"Team 32"
+                },
+                {
+                    "Team_Code":"T33",
+                    "Team_Name":"Team 33"
+                },
+                {
+                    "Team_Code":"T34",
+                    "Team_Name":"Team 34"
+                },
+                {
+                    "Team_Code":"T35",
+                    "Team_Name":"Team 35"
+                },
+                {
+                    "Team_Code":"T36",
+                    "Team_Name":"Team 36"
+                },
+                {
+                    "Team_Code":"T37",
+                    "Team_Name":"Team 37"
+                },
+                {
+                    "Team_Code":"T38",
+                    "Team_Name":"Team 38"
+                },
+                {
+                    "Team_Code":"T39",
+                    "Team_Name":"Team 39"
+                },
+                {
+                    "Team_Code":"T40",
+                    "Team_Name":"Team 40"
+                },
+                {
+                    "Team_Code":"ST",
+                    "Team_Name":"Stair Team"
+                }
+
+            ],
+            "Roles":[
+                {
+                    "Role_Code":"GC",
+                    "Role_Name":"Ground Captain"
+                },
+                {
+                    "Role_Code":"LC",
+                    "Role_Name":"Load Captain"
+                },
+                {
+                    "Role_Code":"D",
+                    "Role_Name":"Driver"
+                }              
+            ]
+        },
+        {
+            "OpeCode":"OB",
+            "OpeName":"Outbound",
+            "Outbound#":[
+                {
+                    "OBCode":"OB01",
+                    "OBName":"Outbound 1",
+                    "OBLines":[
+                        "01-04",
+                        "05-08",
+                        "09-12",
+                        "13-16"
+                    ]
+                },
+                {
+                    "OBCode":"OB02",
+                    "OBName":"Outbound 2",
+                    "OBLines":[
+                        "01-04",
+                        "05-08",
+                        "09-12",
+                        "13-16"
+                    ]
+                },
+                {
+                    "OBCode":"OB03",
+                    "OBName":"Outbound 3",
+                    "OBLines":[
+                        "01-04",
+                        "05-08",
+                        "09-12",
+                        "13-16"
+                    ]
+                },
+                {
+                    "OBCode":"OB04",
+                    "OBName":"Outbound 4",
+                    "OBLines":[
+                        "01-04",
+                        "05-08",
+                        "09-12",
+                        "13-16"
+                    ]
+                },
+                {
+                    "OBCode":"OBSS",
+                    "OBName":"Supper Secondary",
+                    "OBLines":[
+                        "01-04",
+                        "05-08",
+                        "09-12",
+                        "13-16"
+                    ]
+                }
+            ],
+            "Roles":[
+                {
+                    "Role_Code":"",
+                    "Role_Name":""
+                }             
+            ]
+        },
+        {
+            "OpeCode":"DriDip",
+            "OpeName":"Driver Dispatch",
+            "Roles":[
+                {
+                    "Role_Code":"",
+                    "Role_Name":""
+                }             
+            ]
+        }
+    ]
+}

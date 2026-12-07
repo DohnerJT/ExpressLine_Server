@@ -1,0 +1,17 @@
+{
+  "name": "expressline_server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "run": "node app.js",
+    "dev_run": "node --watch app.js"
+  },
+  "keywords": [],
+  "author": "James T. Dohner",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ws": "^8.22.0"
+  }
+}

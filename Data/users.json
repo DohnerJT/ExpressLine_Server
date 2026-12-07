@@ -1,0 +1,30 @@
+{
+    "users": [
+        {
+            "Email":"james.dohner@fedex.com",
+            "Password":"12345678",
+            "displayName": "JamesD",
+            "EmpNumber":"708694",
+            "NameFirst":"James",
+            "NameLast":"Dohner"
+        },
+        {
+            "Email":"john.doe@fedex.com",
+            "Password":"12345678",
+            "displayName": "JohnD",
+            "EmpNumber":"11002",
+            "NameFirst":"John",
+            "NameLast":"Doe"
+        },
+        {
+            "Email":"bill.worker@fedex.com",
+            "Password":"12345678",
+            "displayName": "BillW",
+            "EmpNumber":"22981",
+            "NameFirst":"Bill",
+            "NameLast":"Worker"
+        }
+    ]
+        
+        
+}
